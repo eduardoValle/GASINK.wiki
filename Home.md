@@ -1,6 +1,6 @@
 #Menu
  
-Home|[Serviços](github.com/eduardoValle/sensorTemperatura/wiki/servicos) | [Imagens]()
+Home|[Serviços](github.com/eduardoValle/sensorTemperatura/wiki/servicos) | [Imagens](github.com/eduardoValle/sensorTemperatura/wiki/imagens)
 :--: | :--: | :--: |
 
 #Objetivo
