@@ -5,6 +5,8 @@
 
 #Serviços 
 
+Serviços utilizados na elaboração e apresentação do trabalho. 
+
 ####Autodesk® 123D® Circuits: 
 O 123D Circuits é um software que permite aos utilizadores simularem a construção de circuitos com placas de ensaio e plataformas de código aberto Arduino. 
 
